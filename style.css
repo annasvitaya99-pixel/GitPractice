@@ -1,0 +1,45 @@
+
+            #home h1 {
+                color: #9d148b;
+                font-size: 36px;
+                font-family: Arial, sans-serif;
+            }
+            #home p {
+                color: rgb(234, 255, 3);
+                font-size: 24px;
+                font-family:'Times New Roman', Times, serif ;
+            }
+            
+            .dog {
+                color: rgb(25, 15, 160);
+            }
+
+            
+            #home {
+                background-color: #7a7fdfc8;
+            }
+            #contact {
+                background-color: #f0f0f0;
+            }
+            #contact h1 {
+                color: #a92438;
+                font-size: 36px;
+                font-family: Arial, sans-serif;
+            }
+           
+.phone {
+    color: rgb(5, 5, 248);
+}
+
+.email {
+    color: rgb(4, 143, 4);
+}
+
+#gallery {
+    background-color: #f9f0cb;
+}
+#gallery h1 {
+    color: #614835;
+    font-size: 36px;
+    font-family: Arial, sans-serif;
+}
